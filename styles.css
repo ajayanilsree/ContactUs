@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+
+*{
+    box-sizing: border-box;
+    font-family: "Syne", sans-serif;
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+    text-decoration: none;
+    color: #fff;
+    background: #0b2447;
+}
+.wrapper{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width:100vw
+}
+h2{
+    margin-bottom:30px;
+}
+.wrapper .contact-name{
+    margin-bottom: 30px;
+    text-align: center;
+}
+.wrapper .contact-email{
+   
+    margin-bottom: 30px;
+    text-align: center;
+}
+.wrapper .contact-mssg{
+  
+    margin-bottom: 30px;
+    text-align: center;
+}
+.wrapper button{
+    border: none;
+    border-radius: 20px;
+    margin-top: 10px;
+    text-align: center;
+    /* margin-left: 35px; */
+    width: 100%;
+    background-color: green;
+    height: 50px;
+    cursor: pointer;
+}
+.wrapper textarea{
+    width: 200px;
+    height: 100px;
+    border-radius: 10px;
+}
+.wrapper input {
+    height: 40px;  
+    border: none;
+    border: 2px solid green;
+    border-radius: 10px;
+}
+.icons{
+    display: flex;
+    justify-content: space-between;
+}
+.icons i:hover{
+    transform: scale(2);
+}
